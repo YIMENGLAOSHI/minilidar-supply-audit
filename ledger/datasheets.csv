@@ -1,0 +1,8 @@
+﻿vendor,product,weight_g,power_w,price_usd,lead_time_weeks,customer_evidence,source,notes
+Hesai,JT16,200,10,499,,E2,hesai.com CES 2025 + DARPA SubT 队使用,brief 主张 ≤200g/≤10W/$499；重量功耗超挂载约束
+Hesai,JT128,500,25,1499,,E2,hesai.com CES 2025,超约束（预期，对照用）
+Livox,HAP mini,100,,,8,E2,livoxtech.com + 机器人客户案例,重量 100 g 超 50 g；lead time 厂商声称 4-8 周
+Livox,Mid-360,265,,,8,E2,livoxtech.com,超约束
+奥比中光,Gemini 345Lg,95,,,,E1,orbbec.com.cn 规格页,-20~65°C 宽温；深度相机；lead time 未登记
+Sony,IMX557 深度传感器,,,,,E0,未找到独立验证,brief 明示 E0 -> 排除
+合成对照,理想候选 A,45,4.2,1200,6,E2,合成数据（测试用）,三约束全满足（负对照 J1 用）
