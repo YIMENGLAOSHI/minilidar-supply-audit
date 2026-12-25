@@ -1,0 +1,49 @@
+vendor,product,dimension,value,evidence_grade,source,notes
+Hesai,JT16,range_reflectivity,200 m @10% 反射率,E2,hesai.com 产品页,厂商公开声称；无第三方实测
+Hesai,JT16,fov,360°×90°,E2,hesai.com 产品页,
+Hesai,JT16,angular_resolution,0.4°（水平）/0.4°（垂直）,E2,hesai.com 产品页,
+Hesai,JT16,frame_rate,10 Hz,E2,hesai.com 产品页,
+Hesai,JT16,latency_ms,UNKNOWN,UNKNOWN,,**无公开口径**：端到端时延（曝光→点云输出）厂商未给定义与数值
+Hesai,JT16,pointcloud_completeness,UNKNOWN,UNKNOWN,,无第三方完整率测试（不同目标/距离/背景下的有效率）
+Hesai,JT16,sunlight_performance,UNKNOWN,UNKNOWN,,100 klx 直射阳光下的探测衰减无实测数据
+Hesai,JT16,rain_fog_dust,UNKNOWN,UNKNOWN,,雨雾灰尘性能无实测
+Hesai,JT16,temperature,-40 ℃~+85 ℃（声称）,E2,hesai.com 产品页,声称工作温区；无 AEC-Q102/GB/T 类试验报告
+Hesai,JT16,vibration_shock,UNKNOWN,UNKNOWN,,无振动冲击试验报告
+Hesai,JT16,ip_rating,IP67,E2,hesai.com 产品页,声称；无第三方检测报告编号
+Hesai,JT16,emc,UNKNOWN,UNKNOWN,,无 EMC 认证编号（CISPR 25 / ISO 11452 类）
+Hesai,JT16,lifetime_hours,UNKNOWN,UNKNOWN,,无寿命加速试验数据
+Hesai,JT16,change_control,UNKNOWN,UNKNOWN,,无 PCN/变更通知机制公开说明
+Hesai,JT16,functional_safety_docs,UNKNOWN,UNKNOWN,,无 ISO 26262 安全手册/DIA
+Hesai,JT16,data_license,UNKNOWN,UNKNOWN,,点云与标定数据的许可条款未核实
+Livox,HAP mini,range_reflectivity,90 m @10%,E2,livoxtech.com 产品页,
+Livox,HAP mini,fov,120°×45°,E2,livoxtech.com 产品页,
+Livox,HAP mini,angular_resolution,0.22°（等效线数下）,E2,livoxtech.com 产品页,
+Livox,HAP mini,frame_rate,10~20 Hz,E2,livoxtech.com 产品页,
+Livox,HAP mini,latency_ms,UNKNOWN,UNKNOWN,,无端到端时延定义与数值
+Livox,HAP mini,pointcloud_completeness,UNKNOWN,UNKNOWN,,
+Livox,HAP mini,sunlight_performance,UNKNOWN,UNKNOWN,,
+Livox,HAP mini,rain_fog_dust,UNKNOWN,UNKNOWN,,
+Livox,HAP mini,temperature,UNKNOWN,UNKNOWN,,公开页未给车规温区试验结论
+Livox,HAP mini,vibration_shock,UNKNOWN,UNKNOWN,,
+Livox,HAP mini,ip_rating,IP67,E2,livoxtech.com 产品页,声称，无第三方报告编号
+Livox,HAP mini,emc,UNKNOWN,UNKNOWN,,
+Livox,HAP mini,lifetime_hours,UNKNOWN,UNKNOWN,,
+Livox,HAP mini,change_control,UNKNOWN,UNKNOWN,,
+Livox,HAP mini,functional_safety_docs,UNKNOWN,UNKNOWN,,
+Livox,HAP mini,data_license,UNKNOWN,UNKNOWN,,
+Livox,Mid-360,range_reflectivity,40 m @10%,E2,livoxtech.com 产品页,
+Livox,Mid-360,fov,360°×59°,E2,livoxtech.com 产品页,
+Livox,Mid-360,angular_resolution,非重复扫描等效,E2,livoxtech.com 产品页,
+Livox,Mid-360,frame_rate,10 Hz,E2,livoxtech.com 产品页,
+Livox,Mid-360,latency_ms,UNKNOWN,UNKNOWN,,
+Livox,Mid-360,pointcloud_completeness,UNKNOWN,UNKNOWN,,
+Livox,Mid-360,sunlight_performance,UNKNOWN,UNKNOWN,,
+Livox,Mid-360,rain_fog_dust,UNKNOWN,UNKNOWN,,
+Livox,Mid-360,temperature,-20 ℃~+55 ℃（工作）,E2,livoxtech.com 产品页,非车规温区
+Livox,Mid-360,vibration_shock,UNKNOWN,UNKNOWN,,
+Livox,Mid-360,ip_rating,IP67,E2,livoxtech.com 产品页,
+Livox,Mid-360,emc,UNKNOWN,UNKNOWN,,
+Livox,Mid-360,lifetime_hours,UNKNOWN,UNKNOWN,,
+Livox,Mid-360,change_control,UNKNOWN,UNKNOWN,,
+Livox,Mid-360,functional_safety_docs,UNKNOWN,UNKNOWN,,
+Livox,Mid-360,data_license,UNKNOWN,UNKNOWN,,
