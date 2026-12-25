@@ -1,5 +1,9 @@
 # minilidar-supply-audit — 微小型雷达供应链可及性审计（garden-feasibility 05 号执行线）
 
+> [!NOTE]
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-24 · 提交历史见 [commits](https://github.com/YIMENGLAOSHI/minilidar-supply-audit/commits/main) · **research-os 方法与执行线**
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
+
 三硬约束（≤50 g / <5 W / 可交付）台账审计器。零第三方依赖（Python 3.8+）。
 
 ## 一键复现
