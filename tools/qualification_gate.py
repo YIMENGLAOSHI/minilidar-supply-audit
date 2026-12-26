@@ -36,8 +36,8 @@ GRADES = ("E1", "E2", "E3", "UNKNOWN")
 
 
 def load(path):
-    rows = list(csv.DictReader(open(path, encoding="utf-8-sig")))
-    return rows
+    with open(path, encoding="utf-8-sig") as fh:
+        return list(csv.DictReader(fh))
 
 
 def audit(rows):
