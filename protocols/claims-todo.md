@@ -1,6 +1,8 @@
+YIMENGLAOSHI/minilidar-supply-audit files= 9 candidates= 1
+
 # claims 待登记清单（自动扫描，非结论）
 
-本文件由 `frontier-watch/tools/claim_scan.py` 扫描本仓 Markdown 生成。
+本文件由 `frontier-watch/tools/claim_scan.py` 生成。
 **它不是结论，也不判定真伪**——只是把带数字的表述摆出来，让作者决定哪些要登记。
 
 ## 为什么要有这一步
@@ -12,15 +14,11 @@
 
 ## 扫描结果
 
-本仓共扫描 9 个 Markdown 文件，命中 5 条量化表述候选。
+本仓共扫描 9 个 Markdown 文件，命中 1 条量化表述候选。
 
 | 位置 | 建议 kind | 信号 | 摘录 |
 |---|---|---|---|
 | `README.md:18` | stat_test | pct | - **公开域无一产品同时满足三硬约束**：6 条真实产品全被抓（最轻 95 g 也超限 90%）。 |
-| `docs/RESULTS.md:9` | stat_test | pct | 2. **重量是第一杀手**：最轻的奥比中光 Gemini 345Lg（95 g）也超限 90%， |
-| `docs/RESULTS.md:10` | stat_test | mult | Hesai JT16（200 g）超 4 倍。跳跃机挂载预算 50 g 意味着 |
-| `docs/RESULTS.md:16` | stat_test | mult,money | JT128 $1499 在区间但超约束 10 倍重量。 |
-| `external/PREREGISTRATION.md:15` | stat_test | mult | \| E-J2 \| 45°C 精度漂移 \| ≤2× 常温漂移为可接受（预注册阈） \| |
 
 
 ## 怎么处理每一条
@@ -50,7 +48,15 @@
 
 清单里出现不等于有问题；清单里不出现也不等于没问题。
 
+**位置带 ⚠ 前缀的**：该路径在仓库文件树里不存在。登记前必须换成仓库内真实路径，否则 `evidence` 会指向不存在的文件，门禁无法核对。
+
 ## 当前状态
 
-5 条候选，**均未登记**。在登记之前，本仓的量化结论对外不成立。
+1 条候选，**均未登记**。在登记之前，本仓的量化结论对外不成立。
 
+## 本轮处置结论
+
+| 项 | 内容 |
+|---|---|
+| 已登记 claim | zero-products-meet-3-hard-constraints · zero-products-qualified-cargrade |
+| 不登记及理由 | lead time 全线 UNVERIFIED，无数字可登记 |
