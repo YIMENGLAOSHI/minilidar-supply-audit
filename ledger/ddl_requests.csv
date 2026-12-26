@@ -1,0 +1,10 @@
+vendor,item,e1_dimension,requested_documents,status,evidence_ref,expected_artifact,follow_up
+Hesai,变更管理协议与批次追溯,change_control,PCN（产品变更通知）流程文件 + 变更通知提前期承诺 + 批次号追溯规则（含固件版本与批次的对应表）,DRAFT,,已签署的变更管理协议副本（PDF，带版本号与日期）,若拒供 → 该维永久停在 E2，结论改为"不可用于车规"
+Hesai,功能安全文档包,functional_safety_docs,Safety Manual（ISO 26262 SEooC 假设条件与非安全要素清单）+ DFA + 器件级 FMEA + PMHF/SP/LFM 指标（如有）,DRAFT,,可读且版本受控的安全文档，落盘 artifacts/vendor/Hesai/,缺 SEooC 假设条件清单时，本仓必须自己写假设并标 UNSAFE-ASSUMED
+Hesai,固件与点云数据权属,data_license,SDK/驱动许可条款全文 + 再分发限制 + 采集点云的数据权属与二次开发条款 + 固件升级义务期限,DRAFT,,许可原文（不得以"见官网"替代，官网会变更）,法务书面意见挂 E1
+Hesai,激光人眼安全分级,eye_safety,IEC 60825-1 分级报告（含测试条件与波长/脉冲参数）+ 铭牌标签图,DRAFT,,第三方或厂商自测报告（自测只到 E2，除非有实验室编号）,无报告即 UNKNOWN
+Livox,变更管理协议与批次追溯,change_control,PCN 流程文件 + 停产通知期 + 批次与固件版本对应关系,DRAFT,,已签署的变更管理协议副本,同 Hesai
+Livox,功能安全文档包,functional_safety_docs,Safety Manual + FMEA + 单点失效指标 + 诊断覆盖率说明（若声称 ISO 26262 相关）,DRAFT,,版本受控安全文档，落盘 artifacts/vendor/Livox/,"若只给 PPT 摘要，按 E3 处理，不晋级"
+Livox,固件与点云数据权属,data_license,SDK 许可 + 固件更新承诺 + 点云数据权属与商用限制,DRAFT,,许可原文,法务书面意见挂 E1
+Livox,激光人眼安全分级,eye_safety,IEC 60825-1 分级报告 + Class 等级与标签,DRAFT,,报告原件（Livox HAP mini 与 Mid-360 需分别提供）,型号不同必须分别索要，不得共用一份
+Livox,车规环境试验报告（已有则索取）,emc,ISO 16750-3/-4 与 CISPR 25 组件级报告（若有客户定制测试）,DRAFT,,报告编号 + 实验室 CNAS 范围页,无报告即维持 UNKNOWN，不得用厂商页面替代

@@ -74,3 +74,41 @@ python tools/qualification_gate.py        # 16 维 × 产品，逐格判证据
 量级（**估算-未询价**）：预算合计 31.7 万 ~ 79.6 万元；串行 99 周，
 并行外协关键路径 26 周（由加速寿命 HTOL 支配）。这些数字只用于判断「做不做」，
 不得当报价引用；询价后新增 quoted_* 列，不就地覆盖估算。
+
+
+## 尽调函（E1 行动表第一批：文件审查三项）
+
+行动表里最便宜、也最可能**直接否决**的一条路径是先要文件而不是先做试验：
+`change_control`、`functional_safety_docs`、`data_license` 三项若供应商不给，
+测得再好也不能晋级。现落成可发出的函与机器可读跟踪表：
+
+| 文件 | 作用 |
+|---|---|
+| `external/letters/DDL-HESAI-JT16.md` | 致 Hesai（含 IEC 60825-1 人眼安全索取项） |
+| `external/letters/DDL-LIVOX-MID360-HAPMINI.md` | 致 Livox（**两款型号各一份**，不接受集团通用件覆盖） |
+| `ledger/ddl_requests.csv` | 9 条请求：vendor / 维度 / 索取文件清单 / 状态 / evidence_ref / 收到后落盘位置 |
+| `tools/ddl_gate.py` | 覆盖门 + 状态自洽门 |
+
+### 两条刻意的限制（防止"写了函=有进展"）
+
+1. **函件状态全是 `DRAFT`，一封都没发出。** `ddl_gate.py` 只在
+   `RECEIVED` 且带 `evidence_ref` 时才承认收到；`DRAFT`/`SENT` 填了
+   `evidence_ref` 直接判自相矛盾。
+2. **资格判定完全不受影响。** 测试 `TestQualificationUnmoved` 直接断言：
+   两封函存在时 `QUALIFIED` 仍为 0、台账仍无 E1 行。
+   （这与 `docs/E1-EVIDENCE-PLAN.md` 的原则一致：方案与请求都不是证据。）
+
+函里写死了两条容易被供应商绕过的口子：许可条款**不接受"见官网"**（页面会变，
+无法归档即无法复核）；未标注适用范围的 PPT 摘要按 E3 记录而**不是**证据。
+
+### CI 里补了一条硬门
+
+原 `ci.yml` 的测试步骤在"未声明依赖"时把失败降级成 `::warning::`——那是假门。
+新增步骤直接跑 `unittest discover` + `qualification_gate.py` + `ddl_gate.py`，
+`set -euo pipefail`，不接受降级。
+
+测试：新增 13 项（`tests/test_ddl.py`），全量 **40 项 OK**；五条变异对照全被抓
+（删 RECEIVED 出处检查 / 删 DRAFT 矛盾检查 / 删维度覆盖循环 / 放开状态白名单 /
+台账伪造 RECEIVED）。其中"删维度覆盖循环"首轮**漏抓**——因为 `check()` 里还有一条
+与行动表交叉核对的冗余检查在兜底，测试只断言 `problems` 非空就看不出来；
+已改成断言具体消息，并把这条教训写在测试注释里。
