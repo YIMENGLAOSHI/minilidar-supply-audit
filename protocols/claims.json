@@ -23,10 +23,34 @@
       "value": 0,
       "unit": "款（QUALIFIED 车规资格）",
       "reconciled": true,
-      "derivation": "3 款产品全部 INSUFFICIENT_EVIDENCE，每款 10–11 个维度无证据；口径为只有 E1（第三方实测/认证）计入资格",
+      "derivation": "3 款产品全部 INSUFFICIENT_EVIDENCE。每款 16 个维度中 0 维达到 E1（第三方实测/认证）：10–11 维完全无信息（UNKNOWN），其余 5–6 维只有厂商页面声称（E2），按本仓口径同样不计入资格。口径为只有 E1 计入资格",
       "can_be_quoted": true,
       "quote_scope": "结论是「证据面缺失」而非「产品不合格」，两者不得混用或互相顶替"
+    },
+    {
+      "id": "jt128-price-in-range-weight-10x",
+      "kind": "quant_claim",
+      "evidence": "ledger/datasheets.csv",
+      "source_date": "2026-12-24",
+      "value": 1499,
+      "unit": "USD (整机公开价)",
+      "reconciled": true,
+      "derivation": "Hesai JT128：价格 $1499、重量 500 g、功耗 25 W（台账 datasheets.csv，E2 厂商页面）。500 g 正好是 50 g 预算的 10 倍；$1499 落在 RESULTS 第 4 条的 $500–$1500 价格区间内",
+      "can_be_quoted": false,
+      "quote_scope": "价格是厂商公开声称（E2），非采购报价；「在价格区间内」依赖 RESULTS 第 4 条给出的 $500–$1500 口径，该预算区间未被立项文档固定。本条的作用是反例：唯一价格落在区间内的真实产品，重量超 10 倍——证明三硬约束的绑定项是重量而非价格，不得据价格可接受推断可用"
+    },
+    {
+      "id": "jt16-price-499-below-floor",
+      "kind": "quant_claim",
+      "evidence": "ledger/datasheets.csv",
+      "source_date": "2026-12-24",
+      "value": 499,
+      "unit": "USD (整机公开价)",
+      "reconciled": true,
+      "derivation": "Hesai JT16：价格 $499、重量 200 g、功耗 10 W（台账 datasheets.csv，E2 厂商页面）。价格低于 $500 下沿，但重量超 4 倍、功耗为 <5 W 预算的 2 倍",
+      "can_be_quoted": false,
+      "quote_scope": "价格是厂商公开声称（E2），RESULTS 第 4 条原文自注「采购口径未证实」；「略低于 $500 预算下沿」只在 RESULTS 出现一次，不得当作可采购报价。价格便宜不改变其重量与功耗双双超限的判决"
     }
   ],
-  "unregistered_note": "lead time 全线 UNVERIFIED，无数字可登记。"
+  "unregistered_note": "lead time 全线 UNVERIFIED，无数字可登记。另：ledger/automotive_qualification.csv 的 range_reflectivity / fov / angular_resolution / frame_rate / ip_rating 等行是产品规格数据，不是审计结论，不登记为 claim；它们的存在正是零 E1 的证明——有值也只是 E2 声称。external/PREREGISTRATION.md 的 E-J1/E-J2 与 docs/审计方法.md 的 J1–J4 是冻结判据，判据不是结果，不登记。"
 }
