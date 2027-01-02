@@ -1,7 +1,11 @@
 # claims 待登记清单（自动扫描，非结论）
 
-本文件由 `frontier-watch/tools/claim_scan.py` 生成。
+本文件由 `frontier-watch/tools/claim_scan.py` **v0.8.3** 生成，扫描日 2027-01-02。
+本次参数：`max_files=14, max_tables=20, schema=on`
 **它不是结论，也不判定真伪**——只是把带数字的表述摆出来，让作者决定哪些要登记。
+
+> 版本行的用途：扫描规则变更会改变候选集合（v0.8.2 补量级信号时 13 仓 131 → 160）。
+> 清单若由旧版生成，它列出的候选就不完整，而**未列出的数字无法被审阅**。
 
 ## 为什么要有这一步
 
@@ -12,8 +16,8 @@
 
 ## 扫描范围
 
-本次扫描 9 个 Markdown 文件、5 个表格/JSON 台账文件，共命中 9 条量化表述候选
-（Markdown 5 条，台账 4 条）。
+本次扫描 9 个 Markdown 文件、5 个表格/JSON 台账文件，共命中 13 条量化表述候选
+（Markdown 9 条，台账 4 条）。
 
 台账也算候选，是因为**宣称为不因换了文件格式就不算宣称**。把数字写进 `ledger/*.csv`
 或 `registry/*.json` 不会让它消失，只会让只扫 Markdown 的工具漏掉它。
@@ -21,9 +25,13 @@
 | 位置 | 来源 | 建议 kind | 信号 | 摘录 |
 |---|---|---|---|---|
 | `README.md:18` | Markdown | stat_test | pct | - **公开域无一产品同时满足三硬约束**：6 条真实产品全被抓（最轻 95 g 也超限 90%）。 |
+| `README.md:50` | Markdown | stat_test | magnitude | **当前结论（公开域）**：3 款产品全部 `INSUFFICIENT_EVIDENCE`， |
+| `README.md:74` | Markdown | stat_test | money,magnitude | 量级（**估算-未询价**）：预算合计 31.7 万 ~ 79.6 万元；串行 99 周， |
 | `docs/RESULTS.md:9` | Markdown | stat_test | pct | 2. **重量是第一杀手**：最轻的奥比中光 Gemini 345Lg（95 g）也超限 90%， |
 | `docs/RESULTS.md:10` | Markdown | stat_test | mult | Hesai JT16（200 g）超 4 倍。跳跃机挂载预算 50 g 意味着 |
 | `docs/RESULTS.md:16` | Markdown | stat_test | mult,money | JT128 $1499 在区间但超约束 10 倍重量。 |
+| `docs/审计方法.md:8` | Markdown | stat_test | money,magnitude | **≤ 50 g、< 5 W、能真实交付**（小批量 ≤500 台、$500–2000、lead time 有登记）。 |
+| `external/BUDGET.md:10` | Markdown | stat_test | magnitude | 无渠道判 EXTERNAL_NOT_RUN，保留 C-SC1 台账结论。 |
 | `external/PREREGISTRATION.md:15` | Markdown | stat_test | mult | \| E-J2 \| 45°C 精度漂移 \| ≤2× 常温漂移为可接受（预注册阈） \| |
 | `ledger/automotive_qualification.csv:2` | 台账 | stat_test | pct | vendor=Hesai \| product=JT16 \| dimension=range_reflectivity \| value=200 m @10% 反射率 \| evide... |
 | `ledger/automotive_qualification.csv:18` | 台账 | stat_test | pct | vendor=Livox \| product=HAP mini \| dimension=range_reflectivity \| value=90 m @10% \| eviden... |
@@ -68,5 +76,5 @@
 
 ## 当前状态
 
-9 条候选，**均未登记**。在登记之前，本仓的量化结论对外不成立。
+13 条候选，**均未登记**。在登记之前，本仓的量化结论对外不成立。
 
